@@ -1,0 +1,6 @@
+[project]
+name = "aidemo-text-analyzer"
+version = "1.0.0"
+description = "A dependency-free, local text analysis demo"
+requires-python = ">=3.10"
+dependencies = []
